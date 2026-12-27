@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm tuprkkn-maker 👋
+![tuprkkn-maker — engineering blueprint banner](assets/banner-blueprint.svg)
 
 **Building small, finished things with AI — video pipelines, interactive web, and 3D miniatures.**
 
@@ -10,7 +10,7 @@
 
 ---
 
-### 🛠️ What I build
+### 📐 What I build
 
 - 🎬 **Code-driven video** — frame-by-frame animation pipelines with scripted scenes, TTS narration and burned-in subtitles (FFmpeg + Python)
 - 🌐 **Interactive web toys & tools** — single-file web apps with real interaction, not static pages (JavaScript / Three.js)
