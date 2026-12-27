@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="320" fill="#1d4e79"/>
+  <rect width="1200" height="320" fill="url(#grid)"/>
+  <rect x="18" y="18" width="1164" height="284" fill="none" stroke="#eaf4ff" stroke-width="2"/>
+  <rect x="30" y="30" width="1140" height="260" fill="none" stroke="#eaf4ff" stroke-opacity="0.5" stroke-width="1"/>
+  <text x="48" y="62" font-family="'Courier New', monospace" font-size="19" fill="#bcd9f5">DWG NO. 001 · SCALE 1:1 · SHEET 1/1</text>
+  <text x="1152" y="62" text-anchor="end" font-family="'Courier New', monospace" font-size="19" fill="#bcd9f5">REV. A</text>
+  <text x="600" y="152" text-anchor="middle" font-family="'Courier New', monospace" font-size="60" font-weight="bold" fill="#ffffff">tuprkkn-maker</text>
+  <line x1="330" y1="182" x2="870" y2="182" stroke="#eaf4ff" stroke-width="1.5"/>
+  <line x1="330" y1="174" x2="330" y2="190" stroke="#eaf4ff" stroke-width="1.5"/>
+  <line x1="870" y1="174" x2="870" y2="190" stroke="#eaf4ff" stroke-width="1.5"/>
+  <text x="600" y="222" text-anchor="middle" font-family="'Courier New', monospace" font-size="25" fill="#eaf4ff">small things, finished properly</text>
+  <text x="600" y="262" text-anchor="middle" font-family="'Courier New', monospace" font-size="21" fill="#bcd9f5">design · simulation · AI workflows</text>
+</svg>
